@@ -12,6 +12,7 @@
   "dependencies": {
     "@vercel/og": "^0.8.5",
     "dotenv": "^17.2.3",
+    "groq-sdk": "^0.37.0",
     "lucide-react": "^0.553.0",
     "mongodb": "^7.0.0",
     "mongoose": "^8.19.3",
@@ -19,6 +20,7 @@
     "next-seo": "^7.0.1",
     "react": "^18",
     "react-dom": "^18",
+    "recharts": "^3.5.1",
     "tsx": "^4.20.6"
   },
   "devDependencies": {
